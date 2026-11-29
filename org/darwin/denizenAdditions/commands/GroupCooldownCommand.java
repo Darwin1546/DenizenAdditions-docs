@@ -17,6 +17,11 @@
     // "group:" takes cooldown group keys directly (like "mypack:spell") and always needs a duration.
     //
     // A duration of 0 removes the cooldown.
+    //
+    // Vanilla keeps cooldowns only in memory and loses track of them on the client after a respawn or world change.
+    // DenizenAdditions fixes both for every cooldown group (including vanilla ones, like ender pearls): they're resent to the client
+    // after a respawn or world change (the overlay restarts from full there), and saved on quit and restored on join.
+    // Saved cooldowns count down in real time, so time spent offline counts.
     // Unlike <@link command itemcooldown>, this respects custom cooldown groups: 'itemcooldown stick' doesn't affect a stick in group "mypack:spell".
     //
     // The player defaults to the linked player.
