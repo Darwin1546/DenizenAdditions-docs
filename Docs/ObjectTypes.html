@@ -45,11 +45,12 @@
     </div>
     <input type="text" id="search_bar" placeholder="Search ObjectTypes...">
     <br><br>
-    <h5 id="shown_count" data-total="1" data-noun="object types">Showing all 1 object types...</h5>
+    <h5 id="shown_count" data-total="3" data-noun="object types">Showing all 3 object types...</h5>
 </span>
 <center>
 <div class="categories_box"><h4>Categories:</h4><div class="categories_container">
 <a class="category_link" data-category="denizen" href="#denizen" onclick="doFlashFor('denizen')">Denizen</a>
+ | <a class="category_link" data-category="denizenadditions" href="#denizenadditions" onclick="doFlashFor('denizenadditions')">DenizenAdditions</a>
 </div></div>
 <div class="meta_category" data-category="denizen"><div class="category_header"><br><hr><br><h4>Category: <a id="denizen" href="#denizen" onclick="doFlashFor('denizen')">Denizen</a></h4><br></div>
 <div class="meta_entry" data-names="worldtag" data-text="worldtag changed worldtag w elementtag flaggableobject player.location.world &lt;player.location.world&gt;,space - adjust %value% destroy - adjust %value% full_time:0 the identity format for worlds is the name of the world it should be associated with. for example, to reference the world named &#x27;world1&#x27;, use simply &#x27;world1&#x27;. world names are case insensitive. a worldtag represents a world on the server. this object type is flaggable. flags on this object type will be stored in the world folder in a file named &#x27;denizen_flags.dat&#x27;, like &quot;server/world/denizen_flags.dat&quot;. since minecraft 26, worlds other than the main one are folders inside it, like &quot;server/world/dimensions/minecraft/my_world/denizen_flags.dat&quot;. flags from before a world was migrated to that layout are moved along with it automatically. worldtag matchers, sometimes identified as &quot;&lt;world&gt;&quot;: &quot;world&quot; plaintext: always matches. world name: matches if the world has the given world name, using advanced matchers. &quot;world_flagged:&lt;flag&gt;&quot;: a flag matchable for worldtag flags."><table class="table table-hover"><tbody>
@@ -72,6 +73,30 @@
 <br>"world_flagged:&lt;flag&gt;": a Flag Matchable for WorldTag flags.</td></tr>
 <tr class="table-info"><td class="td-doc-key">Denizen Fork</td><td>Changed by the Denizen fork, see the <a class="official_link" href="https://meta.denizenscript.com/Docs/ObjectTypes/worldtag">original documentation</a>.</td></tr>
 <tr class="table-secondary"><td class="td-doc-key">Source</td><td><a href="https://github.com/Darwin1546/DenizenAdditions-docs/blob/main/Denizen/plugin/src/main/java/com/denizenscript/denizen/objects/WorldTag.java#L1">Denizen/plugin/src/main/java/com/denizenscript/denizen/objects/WorldTag.java#L1</a></td></tr>
+</tbody></table></div>
+</div>
+<div class="meta_category" data-category="denizenadditions"><div class="category_header"><br><hr><br><h4>Category: <a id="denizenadditions" href="#denizenadditions" onclick="doFlashFor('denizenadditions')">DenizenAdditions</a></h4><br></div>
+<div class="meta_entry" data-names="velocitynetworktag" data-text="velocitynetworktag velocitynetworktag velocity elementtag the identity is velocity@network. represents the configured velocity network and its online player snapshot. obtain this object with &lt;@link tag velocity&gt;. denizenadditions"><table class="table table-hover"><tbody>
+<tr class="table-primary"><td class="td-doc-key">Name</td><td><a id="velocitynetworktag" href="#velocitynetworktag" onclick="doFlashFor('velocitynetworktag')"><span class="doc_name">VelocityNetworkTag</span></a></td></tr>
+<tr class="table-default"><td class="td-doc-key">Prefix</td><td>velocity</td></tr>
+<tr class="table-default"><td class="td-doc-key">Base Type</td><td><a class="official_link" title="Denizen meta documentation" href="https://meta.denizenscript.com/Docs/ObjectTypes/ElementTag">ElementTag</a></td></tr>
+<tr class="table-default"><td class="td-doc-key">Identity Format</td><td>The identity is velocity@network.</td></tr>
+<tr class="table-default"><td class="td-doc-key">Description</td><td>Represents the configured Velocity network and its online player snapshot.
+<br>Obtain this object with <span class="meta_url">Tag:</span><a href="../Docs/Tags.html?q=velocity">velocity</a>.</td></tr>
+<tr class="table-warning"><td class="td-doc-key">Requires</td><td>DenizenAdditions</td></tr>
+<tr class="table-secondary"><td class="td-doc-key">Source</td><td><a href="https://github.com/Darwin1546/DenizenAdditions-docs/blob/main/org/darwin/denizenAdditions/velocity/VelocityPlayerTag.java#L98">org/darwin/denizenAdditions/velocity/VelocityPlayerTag.java#L98</a></td></tr>
+</tbody></table></div>
+<div class="meta_entry" data-names="velocityplayertag" data-text="velocityplayertag velocityplayertag vplayer playertag the identity is a minecraft player&#x27;s uuid. represents a player on the connected velocity proxy, including players who have never joined this paper server. an object can also be constructed by uuid while the player is offline. playertag and entitytag tags and mechanisms are available when the player is online on this paper server. use .as[player] or .as[entity] when a command requires that exact object type. denizenadditions"><table class="table table-hover"><tbody>
+<tr class="table-primary"><td class="td-doc-key">Name</td><td><a id="velocityplayertag" href="#velocityplayertag" onclick="doFlashFor('velocityplayertag')"><span class="doc_name">VelocityPlayerTag</span></a></td></tr>
+<tr class="table-default"><td class="td-doc-key">Prefix</td><td>vplayer</td></tr>
+<tr class="table-default"><td class="td-doc-key">Base Type</td><td><a class="official_link" title="Denizen meta documentation" href="https://meta.denizenscript.com/Docs/ObjectTypes/PlayerTag">PlayerTag</a></td></tr>
+<tr class="table-default"><td class="td-doc-key">Identity Format</td><td>The identity is a Minecraft player's UUID.</td></tr>
+<tr class="table-default"><td class="td-doc-key">Description</td><td>Represents a player on the connected Velocity proxy, including players who have never joined this Paper server.
+<br>An object can also be constructed by UUID while the player is offline.
+<br>PlayerTag and EntityTag tags and mechanisms are available when the player is online on this Paper server.
+<br>Use .as[player] or .as[entity] when a command requires that exact object type.</td></tr>
+<tr class="table-warning"><td class="td-doc-key">Requires</td><td>DenizenAdditions</td></tr>
+<tr class="table-secondary"><td class="td-doc-key">Source</td><td><a href="https://github.com/Darwin1546/DenizenAdditions-docs/blob/main/org/darwin/denizenAdditions/velocity/VelocityPlayerTag.java#L1">org/darwin/denizenAdditions/velocity/VelocityPlayerTag.java#L1</a></td></tr>
 </tbody></table></div>
 </div>
 
